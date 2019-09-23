@@ -13,11 +13,11 @@ Auto-generated documentation is available at [http://api.frenoy.net/](http://api
 The following projects are using TabT-API to provide additional TT servives:
 
 - https://wedstrijden.vttl.be/
+- http://scorebord.vttl.be/
 - http://wb.pieterp.be/
 - https://github.com/Laoujin/ttc-test-tabtapi
 - https://www.drupal.org/project/tabt
 - http://tabt.mentalis.org/
-- http://scorebord.ttcdeinze.be/
 - https://github.com/PowerDBAKlaas/TableTennisBE
 - https://tt-manager.be/
 
