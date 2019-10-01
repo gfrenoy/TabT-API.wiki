@@ -20,5 +20,6 @@ The following projects are using TabT-API to provide additional TT servives:
 - http://tabt.mentalis.org/
 - https://github.com/PowerDBAKlaas/TableTennisBE
 - https://tt-manager.be/
+- http://www.tafeltennis.one/
 
 Please create an issue to have your project added in this list.
