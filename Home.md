@@ -21,5 +21,6 @@ The following projects are using TabT-API to provide additional TT servives:
 - https://github.com/PowerDBAKlaas/TableTennisBE
 - https://tt-manager.be/
 - http://www.tafeltennis.one/
+- BePing [iOS](https://apps.apple.com/be/app/beping/id1358319169) | [Android](https://play.google.com/store/apps/details?id=be.floca.beping) 
 
 Please create an issue to have your project added in this list.
