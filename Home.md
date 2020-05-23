@@ -10,7 +10,7 @@ Auto-generated documentation is available at [http://api.frenoy.net/](http://api
 
 ## Projects using TabT-API
 
-The following projects are using TabT-API to provide additional TT servives:
+The following projects are using TabT-API to provide additional TT services:
 
 - https://wedstrijden.vttl.be/
 - http://scorebord.vttl.be/
